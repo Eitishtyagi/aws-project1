@@ -1,0 +1,13 @@
+version: 0.2
+phases:
+  install:
+    commands:
+      - echo "Installing dependencies (none)"
+  build:
+    command:
+      - echo "Building static website..."
+      - echo "Build completed!"
+artifacts:
+  files:
+    - '**/*'
+  base-directory: .
